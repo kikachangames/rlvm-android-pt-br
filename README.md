@@ -16,6 +16,7 @@ Modificação do port para facilitar a aplicação dos patches de tradução pt-
 - Fontes modificadas embutidas, para exibir a acentuação das traduções.
 - Menu de volume dentro do jogo, com ajuste separado para música, vozes, efeitos sonoros e sons do sistema.
 - Menus com visual escuro e laterais pretas.
+- Janela de salvar/carregar em português: espaços vazios como "SEM DADOS", data no formato DD-MM-AA e numeração sem caracteres estranhos.
 - Atualização de sdk (target 27) para rodar em versões mais atuais do Android.
 
 ## Jogos traduzidos suportados
