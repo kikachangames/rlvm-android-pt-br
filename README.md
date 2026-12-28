@@ -43,6 +43,3 @@ Modificação do port para facilitar a aplicação dos patches de tradução pt-
 - Se o Android recusar a atualização por conflito com o aplicativo já instalado, desinstale a versão antiga do rlvm e instale a nova.
 
 :warning: Abrir outras VNs com nosso apk modificado poderá ocasionar em erros nos textos, já que embutimos uma fonte com substituição de caracteres para suportar a acentuação em nossas traduções.
-
-## Quero desenvolver minha própria versão do rlvm-android
-Dê uma olhada em https://github.com/AndnixSH/APKToolGUI.
