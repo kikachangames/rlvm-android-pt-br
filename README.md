@@ -27,17 +27,6 @@ Modificação do port para facilitar a aplicação dos patches de tradução pt-
 ## Qual arquivo baixar?
 Baixe o **`rlvm_target27_unico.apk`**. Ele roda as três VNs.
 
-Se preferir um apk para cada jogo, também há versões dedicadas:
-
-| Arquivo | Jogo |
-|---|---|
-| `rlvm_target27_unico.apk` | Kanon, AIR e CLANNAD |
-| `rlvm_target27_kanon.apk` | Kanon |
-| `rlvm_target27_air.apk` | AIR |
-| `rlvm_target27_clannad.apk` | CLANNAD |
-
-O Android só permite manter um desses apk instalado por vez.
-
 ## Como usar
 - Instale o .apk.
 - Nas configurações do Android, dê permissão para o rlvm acessar as pastas. Sem ela, o jogo pode não abrir ou não salvar.
