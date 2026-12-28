@@ -42,7 +42,7 @@ Modificação do port para facilitar a aplicação dos patches de tradução pt-
 - Os saves ficam na pasta `.rlvm`, dentro da pasta de cada jogo. Antes de trocar de apk ou apagar os arquivos do jogo, faça uma cópia dela.
 - Se o Android recusar a atualização por conflito com o aplicativo já instalado, desinstale a versão antiga do rlvm e instale a nova.
 
-:warning: Abrir outras VNs com nossos apk modificados poderá ocasionar em erros nos textos, já que embutimos uma fonte com substituição de caracteres para suportar a acentuação em nossas traduções.
+:warning: Abrir outras VNs com nosso apk modificado poderá ocasionar em erros nos textos, já que embutimos uma fonte com substituição de caracteres para suportar a acentuação em nossas traduções.
 
 ## Quero desenvolver minha própria versão do rlvm-android
 Dê uma olhada em https://github.com/AndnixSH/APKToolGUI.
