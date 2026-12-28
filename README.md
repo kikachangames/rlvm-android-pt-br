@@ -24,9 +24,6 @@ Modificação do port para facilitar a aplicação dos patches de tradução pt-
 - AIR (Standard Edition - Tradução: Kikachan Games)
 - CLANNAD (Full Voice - Tradução: Zero Force Translations)
 
-## Qual arquivo baixar?
-Baixe o **`rlvm_target27_unico.apk`**. Ele roda as três VNs.
-
 ## Como usar
 - Instale o .apk.
 - Nas configurações do Android, dê permissão para o rlvm acessar as pastas. Sem ela, o jogo pode não abrir ou não salvar.
